@@ -2,5 +2,9 @@
   "extends": [
     "config:base",
     ":automergeMinor"
+  ],
+  "ignoreDeps": [
+    "androidx.appcompat:appcompat",
+    "com.google.android.material:material"
   ]
 }
