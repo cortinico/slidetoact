@@ -6,7 +6,7 @@ android {
     compileSdk = 35
     defaultConfig {
         applicationId = "com.ncorti.slidetoact.example"
-        minSdk = 14
+        minSdk = 23
         versionCode = 1
         versionName = "1.0"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
@@ -20,8 +20,8 @@ android {
 dependencies {
     implementation(project(":slidetoact"))
 
-    implementation("androidx.appcompat:appcompat:1.6.1")
-    implementation("com.google.android.material:material:1.11.0")
+    implementation("androidx.appcompat:appcompat:1.8.0")
+    implementation("com.google.android.material:material:1.14.0")
 
     testImplementation("junit:junit:4.13.2")
 

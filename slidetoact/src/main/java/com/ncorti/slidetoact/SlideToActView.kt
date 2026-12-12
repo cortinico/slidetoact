@@ -302,7 +302,27 @@ class SlideToActView
 
         private var bounceAnimator: ValueAnimator =
             ValueAnimator.ofInt(
-                0, 50, 0, 20, 0, 5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+                0,
+                50,
+                0,
+                20,
+                0,
+                5,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
             )
 
         /** Public flag to enable bounce animation */
@@ -334,17 +354,19 @@ class SlideToActView
                 )
             try {
                 mDesiredSliderHeight =
-                    TypedValue.applyDimension(
-                        TypedValue.COMPLEX_UNIT_DIP,
-                        mDesiredSliderHeightDp,
-                        resources.displayMetrics,
-                    ).toInt()
+                    TypedValue
+                        .applyDimension(
+                            TypedValue.COMPLEX_UNIT_DIP,
+                            mDesiredSliderHeightDp,
+                            resources.displayMetrics,
+                        ).toInt()
                 mDesiredSliderWidth =
-                    TypedValue.applyDimension(
-                        TypedValue.COMPLEX_UNIT_DIP,
-                        mDesiredSliderWidthDp,
-                        resources.displayMetrics,
-                    ).toInt()
+                    TypedValue
+                        .applyDimension(
+                            TypedValue.COMPLEX_UNIT_DIP,
+                            mDesiredSliderWidthDp,
+                            resources.displayMetrics,
+                        ).toInt()
 
                 val defaultOuter =
                     ContextCompat.getColor(
@@ -667,9 +689,7 @@ class SlideToActView
 
         // Intentionally override `performClick` to do not lose accessibility support.
         @Suppress("RedundantOverride")
-        override fun performClick(): Boolean {
-            return super.performClick()
-        }
+        override fun performClick(): Boolean = super.performClick()
 
         override fun onTouchEvent(event: MotionEvent?): Boolean {
             if (event != null && event.action == MotionEvent.ACTION_DOWN) {
@@ -743,14 +763,13 @@ class SlideToActView
         private fun checkInsideButton(
             x: Float,
             y: Float,
-        ): Boolean {
-            return (
+        ): Boolean =
+            (
                 0 < y &&
                     y < mAreaHeight &&
                     mEffectivePosition < x &&
                     x < (mAreaHeight + mEffectivePosition)
             )
-        }
 
         /**
          * Private method for increasing/decreasing the position
@@ -965,9 +984,7 @@ class SlideToActView
          * Method that returns the 'mIsCompleted' flag
          * @return True if slider is in the Complete state
          */
-        fun isCompleted(): Boolean {
-            return this.mIsCompleted
-        }
+        fun isCompleted(): Boolean = this.mIsCompleted
 
         /**
          * Bounce animation on the slider on start
